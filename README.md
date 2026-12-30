@@ -1,13 +1,13 @@
-# 你好，我是 Jungod 👋
+# 你好，我是 钧 👋
 
-我在西北工业大学学习航空航天工程和计算机科学。我写工具来测试 AI 智能体，也在探索无人机如何自主导航。
+我在西北工业大学学习航空航天工程。目前，我关注大语言模型与无人机集群中的群体行为涌现。
 
 写代码之余，我用照片记录生活，欢迎来看看我的[摄影日记](https://jungod.cn)。
 
 ---
 
-# Hi, I'm Jungod 👋
+# Hi, I'm Jun 👋
 
-I study aerospace engineering and computer science at Northwestern Polytechnical University. I build tools for testing AI agents and explore how drones navigate on their own.
+I study aerospace engineering at Northwestern Polytechnical University. My current research interests include large language models and how collective behavior emerges in drone swarms.
 
 Away from the keyboard, I keep a [photo diary](https://jungod.cn).
